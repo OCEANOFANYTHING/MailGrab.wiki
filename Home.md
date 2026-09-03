@@ -9,6 +9,7 @@ This wiki is the deep-dive reference. The [README](https://github.com/OCEANOFANY
 **Getting oriented**
 - [Installation](Installation) — getting MailGrab running on Windows, Linux, or macOS
 - [Quick Start](Quick-Start) — your first crawl, interactive and batch mode
+- [MCP Server](MCP-Server) — use MailGrab as a tool from Claude Code, Claude Desktop, Cursor, Copilot, or Codex CLI
 
 **Reference**
 - [CLI Reference](CLI-Reference) — every flag, what it does, its default
@@ -42,3 +43,5 @@ python MailGrab.py --url https://example.com --depth 30 --resume
 ```
 
 Every crawl writes `_emails.txt`, `_scrappedUrls.txt`, `_emails.csv`, `_results.json`, and `_MailGrabLog.txt` to the current directory. See [Output Files](Output-Files) for what's in each one.
+
+Prefer to let an AI agent drive it instead? See [MCP Server](MCP-Server) — `python mailgrab_mcp_server.py` exposes the same crawl as a tool call for Claude Code, Claude Desktop, Cursor, Copilot, and Codex CLI.
