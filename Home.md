@@ -1,5 +1,7 @@
 # MailGrab Wiki
 
+🚀 **[MailGrab v2](https://github.com/OCEANOFANYTHING/MailGrab/releases/tag/v2.0.0) is here — more firepower packed:** concurrent crawling, an MCP server for AI agents (Claude, Copilot, Cursor, Codex), `robots.txt`-aware crawling, email de-obfuscation, MX validation, resume/append modes, and a lot more. See the [release notes](https://github.com/OCEANOFANYTHING/MailGrab/releases/tag/v2.0.0) for the full rundown.
+
 MailGrab is a concurrent, `robots.txt`-aware email harvester: give it a URL (or a file full of them), it crawls the site's links, pulls out email addresses (including ones hidden behind obfuscation tricks), and saves everything in plain text, CSV, and JSON.
 
 This wiki is the deep-dive reference. The [README](https://github.com/OCEANOFANYTHING/MailGrab#readme) covers installation and a quick start; here you'll find **every feature explained**, **how to use it**, and **what's actually happening behind the scenes**.
