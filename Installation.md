@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- Python 3.9+
+- Python 3.11 or newer
 - Windows, Linux, or macOS
 - pip3
 - An internet connection (MailGrab pings `oceanofanything.github.io` at startup as a connectivity check — see [FAQ & Troubleshooting](FAQ-and-Troubleshooting) if you're running it somewhere offline/sandboxed)
@@ -16,31 +16,23 @@ cd MailGrab
 
 ## Install dependencies
 
-**Windows** — run the installer:
+**Windows:**
 
 ```shell
-install.bat
+python install/install.py
 ```
 
-or directly:
+**Linux / macOS**, into a virtual environment, so you don't need root:
 
 ```shell
-python -u install.py
+python3 -m venv .venv
+source .venv/bin/activate
+python install/install.py
 ```
 
-**Linux / macOS** — the installer needs root to install system-wide packages:
+Run `source .venv/bin/activate` again whenever you open a new terminal.
 
-```shell
-sudo python -u install.py
-```
-
-**Manually, on any platform** — the installer is really just a friendly wrapper around pip:
-
-```shell
-pip install -r requirements.txt
-```
-
-> `install/install.py` installs a curated subset of packages (the direct dependencies), while the root `requirements.txt` is the full pinned dependency tree used for automated dependency-update tracking (Renovate) and security scanning (CodeQL). Either one gets you a working install; if you add a new import to `MailGrab.py` yourself, add the package to both.
+The installer runs `pip install -r requirements.txt` and stops with an error if something can't be installed, so you can also run that command yourself. If you add a new import to `MailGrab.py`, add its package to `requirements.txt`.
 
 ## Run it
 
